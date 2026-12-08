@@ -7,7 +7,7 @@
 				"id": "06b256c7-4869-40ab-82c1-3c74bff19009",
 				"name": "aind-running-speed-nwb",
 				"slug": "7501486",
-				"version": 12,
+				"version": 17,
 				"app_panel": true
 			},
 			"resources": {
@@ -32,7 +32,7 @@
 				"id": "b6908082-5b36-4e64-91d2-1b960d93a31d",
 				"name": "aind-stimulus-camstim-nwb",
 				"slug": "6731893",
-				"version": 3,
+				"version": 7,
 				"app_panel": true
 			},
 			"resources": {
@@ -65,7 +65,7 @@
 				"id": "b8993607-57ed-4cbe-8b18-a0523228410f",
 				"name": "aind-ophys-camstim-behavior-qc",
 				"slug": "2806581",
-				"version": 3
+				"version": 4
 			},
 			"resources": {
 				"cpus": 1,
@@ -92,7 +92,7 @@
 				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5",
 				"name": "aind-licks-rewards-nwb",
 				"slug": "3770822",
-				"version": 2,
+				"version": 5,
 				"app_panel": true
 			},
 			"resources": {
@@ -125,10 +125,10 @@
 		{
 			"name": "capsule_aind_pipeline_processing_metadata_aggregator_7",
 			"capsule": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a",
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653",
 				"name": "aind-pipeline-processing-metadata-aggregator",
-				"slug": "8250608",
-				"version": 6,
+				"slug": "8324994",
+				"version": 8,
 				"app_panel": true
 			},
 			"resources": {
@@ -151,10 +151,34 @@
 					"name": "aind-running-speed-nwb",
 					"source_path": "*.json",
 					"collect": true
+				},
+				{
+					"id": "vVSwgFc277NQetjN",
+					"source_id": "capsule_aind_stimulus_camstim_nwb_4",
+					"type": "capsule",
+					"name": "aind-stimulus-camstim-nwb",
+					"source_path": "*.json",
+					"collect": true
+				},
+				{
+					"id": "bNLiKNSmoMylXM3k",
+					"source_id": "capsule_aind_ophys_camstim_behavior_qc_5",
+					"type": "capsule",
+					"name": "aind-ophys-camstim-behavior-qc",
+					"source_path": "*.json",
+					"collect": true
+				},
+				{
+					"id": "5OThBZOCYjtnisOj",
+					"source_id": "capsule_aind_licks_rewards_nwb_6",
+					"type": "capsule",
+					"name": "aind-licks-rewards-nwb",
+					"source_path": "*.json",
+					"collect": true
 				}
 			],
 			"results": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a"
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
 			}
 		}
 	]
