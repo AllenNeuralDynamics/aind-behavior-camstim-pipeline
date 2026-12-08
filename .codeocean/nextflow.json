@@ -125,10 +125,10 @@
 		{
 			"name": "capsule_aind_pipeline_processing_metadata_aggregator_7",
 			"capsule": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a",
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653",
 				"name": "aind-pipeline-processing-metadata-aggregator",
-				"slug": "8250608",
-				"version": 6,
+				"slug": "8324994",
+				"version": 8,
 				"app_panel": true
 			},
 			"resources": {
@@ -154,7 +154,7 @@
 				}
 			],
 			"results": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a"
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
 			}
 		}
 	]
