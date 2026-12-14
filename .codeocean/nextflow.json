@@ -29,10 +29,11 @@
 		{
 			"name": "capsule_aind_stimulus_camstim_nwb_4",
 			"capsule": {
-				"id": "b6908082-5b36-4e64-91d2-1b960d93a31d",
+				"id": "6b0aa5c9-bc08-46c6-8d16-712d706eb966",
 				"name": "aind-stimulus-camstim-nwb",
-				"slug": "6731893",
-				"version": 7,
+				"slug": "4510069",
+				"commit": "5e66192d80d6c612731ef65b9c04506fcea6fdf3",
+				"image_tag": "167f27ae41e8af97075591ac85a9e145",
 				"app_panel": true
 			},
 			"resources": {
@@ -62,10 +63,11 @@
 		{
 			"name": "capsule_aind_ophys_camstim_behavior_qc_5",
 			"capsule": {
-				"id": "b8993607-57ed-4cbe-8b18-a0523228410f",
+				"id": "a7306bbf-3ea1-4f7f-9b97-cd62658604e5",
 				"name": "aind-ophys-camstim-behavior-qc",
-				"slug": "2806581",
-				"version": 4
+				"slug": "9367761",
+				"commit": "a22e2e3aaf42d8245e593945c7f80786017280e6",
+				"image_tag": "6d9d2ddcbf92df0551e1d47233b30aa5"
 			},
 			"resources": {
 				"cpus": 1,
@@ -89,10 +91,11 @@
 		{
 			"name": "capsule_aind_licks_rewards_nwb_6",
 			"capsule": {
-				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5",
+				"id": "4d1d3b17-2d11-4636-b31c-97875566da99",
 				"name": "aind-licks-rewards-nwb",
-				"slug": "3770822",
-				"version": 5,
+				"slug": "6401169",
+				"commit": "aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd",
+				"image_tag": "7e1148d8433ce10520f7f0949e561588",
 				"app_panel": true
 			},
 			"resources": {
@@ -119,7 +122,7 @@
 				}
 			],
 			"results": {
-				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5"
+				"id": "4d1d3b17-2d11-4636-b31c-97875566da99"
 			}
 		},
 		{
