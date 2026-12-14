@@ -86,10 +86,9 @@
 		{
 			"name": "capsule_aind_licks_rewards_nwb_6",
 			"capsule": {
-				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5",
+				"id": "4d1d3b17-2d11-4636-b31c-97875566da99",
 				"name": "aind-licks-rewards-nwb",
-				"slug": "3770822",
-				"version": 2,
+				"slug": "6401169",
 				"app_panel": true
 			},
 			"resources": {
@@ -120,12 +119,12 @@
 			}
 		},
 		{
-			"name": "capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"name": "capsule_aind_metadata_manager_capsule_7",
 			"capsule": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a",
-				"name": "aind-pipeline-processing-metadata-aggregator",
-				"slug": "8250608",
-				"version": 6,
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653",
+				"name": "aind-metadata-manager-capsule",
+				"slug": "8324994",
+				"version": 9,
 				"app_panel": true
 			},
 			"resources": {
@@ -175,7 +174,7 @@
 				}
 			],
 			"results": {
-				"id": "d51df783-d892-4304-a129-238a9baea72a"
+				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
 			}
 		}
 	]

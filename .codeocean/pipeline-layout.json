@@ -41,37 +41,34 @@
 			"target": "capsule_aind_licks_rewards_nwb_6"
 		},
 		{
-			"id": "xy-edge__capsule_aind_pipeline_processing_metadata_aggregator_7-results",
-			"source": "capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__capsule_aind_metadata_manager_capsule_7-results",
+			"source": "capsule_aind_metadata_manager_capsule_7",
 			"target": "results"
 		},
 		{
-			"id": "xy-edge__capsule_aind_running_speed_nwb_3-capsule_aind_pipeline_processing_metadata_aggregator_7",
-			"selected": false,
+			"id": "xy-edge__capsule_aind_running_speed_nwb_3-capsule_aind_metadata_manager_capsule_7",
 			"source": "capsule_aind_running_speed_nwb_3",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		},
 		{
-			"id": "xy-edge__0603b645-d3f9-4ba6-b3cf-13998ecf52ce-capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__0603b645-d3f9-4ba6-b3cf-13998ecf52ce-capsule_aind_metadata_manager_capsule_7",
 			"source": "0603b645-d3f9-4ba6-b3cf-13998ecf52ce",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		},
 		{
-			"id": "xy-edge__capsule_aind_ophys_camstim_behavior_qc_5-capsule_aind_pipeline_processing_metadata_aggregator_7",
-			"selected": false,
+			"id": "xy-edge__capsule_aind_ophys_camstim_behavior_qc_5-capsule_aind_metadata_manager_capsule_7",
 			"source": "capsule_aind_ophys_camstim_behavior_qc_5",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		},
 		{
-			"id": "xy-edge__capsule_aind_stimulus_camstim_nwb_4-capsule_aind_pipeline_processing_metadata_aggregator_7",
-			"selected": true,
+			"id": "xy-edge__capsule_aind_stimulus_camstim_nwb_4-capsule_aind_metadata_manager_capsule_7",
 			"source": "capsule_aind_stimulus_camstim_nwb_4",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		},
 		{
-			"id": "xy-edge__capsule_aind_licks_rewards_nwb_6-capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__capsule_aind_licks_rewards_nwb_6-capsule_aind_metadata_manager_capsule_7",
 			"source": "capsule_aind_licks_rewards_nwb_6",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		}
 	],
 	"nodes": [
@@ -98,18 +95,6 @@
 		},
 		{
 			"data": {
-				"capsule_id": "d51df783-d892-4304-a129-238a9baea72a"
-			},
-			"id": "capsule_aind_pipeline_processing_metadata_aggregator_7",
-			"position": {
-				"x": 1003.8191681735984,
-				"y": 923.866184448463
-			},
-			"selected": false,
-			"type": "capsule"
-		},
-		{
-			"data": {
 				"capsule_id": "cae6cc32-44f9-49c4-aa70-b0236700e8ee"
 			},
 			"id": "capsule_aind_running_speed_nwb_3",
@@ -122,14 +107,14 @@
 		},
 		{
 			"data": {
-				"capsule_id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5"
+				"capsule_id": "4d1d3b17-2d11-4636-b31c-97875566da99"
 			},
 			"id": "capsule_aind_licks_rewards_nwb_6",
 			"position": {
 				"x": -74.06786814853933,
 				"y": 760.9135461324339
 			},
-			"selected": false,
+			"selected": true,
 			"type": "capsule"
 		},
 		{
@@ -151,12 +136,19 @@
 				"y": -120
 			},
 			"type": "dataset"
+		},
+		{
+			"data": {
+				"capsule_id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
+			},
+			"id": "capsule_aind_metadata_manager_capsule_7",
+			"position": {
+				"x": 1003.8191681735984,
+				"y": 923.866184448463
+			},
+			"selected": true,
+			"type": "capsule"
 		}
 	],
-	"timestamp": 1797291437133,
-	"viewport": {
-		"x": 574.6914325531466,
-		"y": -33.74210952920782,
-		"zoom": 0.6955005914108813
-	}
+	"timestamp": 1797291547842
 }
