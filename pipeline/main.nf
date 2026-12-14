@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:93454ac46a18f4e2d8f20710c5b08d1224b3d14337c899635239d9c71a352dd6
+// hash:sha256:a5becc380f719886dd5da9b430ea8b66bc368cf23d4d12422d56c8f7db5979cc
 
 nextflow.enable.dsl = 1
 
@@ -11,13 +11,16 @@ capsule_aind_running_speed_nwb_3_to_capsule_aind_stimulus_camstim_nwb_4_3 = chan
 ophys_mount_to_aind_ophys_camstim_behavior_qc_4 = channel.fromPath(params.ophys_mount_url + "/", type: 'any')
 capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5 = channel.create()
 ophys_mount_to_aind_licks_rewards_nwb_6 = channel.fromPath(params.ophys_mount_url + "/", type: 'any')
-ophys_mount_to_aind_pipeline_processing_metadata_aggregator_7 = channel.fromPath(params.ophys_mount_url + "/*.json", type: 'any')
-capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8 = channel.create()
+capsule_aind_licks_rewards_nwb_6_to_capsule_aind_pipeline_processing_metadata_aggregator_7_7 = channel.create()
+capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8 = channel.create()
+capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_pipeline_processing_metadata_aggregator_7_9 = channel.create()
+ophys_mount_to_aind_pipeline_processing_metadata_aggregator_10 = channel.fromPath(params.ophys_mount_url + "/*.json", type: 'any')
+capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_11 = channel.create()
 
 // capsule - aind-running-speed-nwb
 process capsule_aind_running_speed_nwb_3 {
-	tag 'capsule-7501486'
-	container "$REGISTRY_HOST/published/06b256c7-4869-40ab-82c1-3c74bff19009:v12"
+	tag 'capsule-5981111'
+	container "$REGISTRY_HOST/capsule/cae6cc32-44f9-49c4-aa70-b0236700e8ee"
 
 	cpus 4
 	memory '30 GB'
@@ -27,14 +30,14 @@ process capsule_aind_running_speed_nwb_3 {
 
 	output:
 	path 'capsule/results/*' into capsule_aind_running_speed_nwb_3_to_capsule_aind_stimulus_camstim_nwb_4_3
-	path 'capsule/results/*.json' into capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8
+	path 'capsule/results/*.json' into capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_11
 
 	script:
 	"""
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=06b256c7-4869-40ab-82c1-3c74bff19009
+	export CO_CAPSULE_ID=cae6cc32-44f9-49c4-aa70-b0236700e8ee
 	export CO_CPUS=4
 	export CO_MEMORY=32212254720
 
@@ -45,9 +48,9 @@ process capsule_aind_running_speed_nwb_3 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v12.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-7501486.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-5981111.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v12.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-7501486.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-5981111.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
@@ -63,8 +66,8 @@ process capsule_aind_running_speed_nwb_3 {
 
 // capsule - aind-stimulus-camstim-nwb
 process capsule_aind_stimulus_camstim_nwb_4 {
-	tag 'capsule-6731893'
-	container "$REGISTRY_HOST/published/b6908082-5b36-4e64-91d2-1b960d93a31d:v3"
+	tag 'capsule-4510069'
+	container "$REGISTRY_HOST/capsule/6b0aa5c9-bc08-46c6-8d16-712d706eb966"
 
 	cpus 4
 	memory '30 GB'
@@ -75,13 +78,14 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 
 	output:
 	path 'capsule/results/*' into capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5
+	path 'capsule/results/*.json' into capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8
 
 	script:
 	"""
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=b6908082-5b36-4e64-91d2-1b960d93a31d
+	export CO_CAPSULE_ID=6b0aa5c9-bc08-46c6-8d16-712d706eb966
 	export CO_CPUS=4
 	export CO_MEMORY=32212254720
 
@@ -92,9 +96,9 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v3.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6731893.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v3.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6731893.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
@@ -110,26 +114,27 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 
 // capsule - aind-ophys-camstim-behavior-qc
 process capsule_aind_ophys_camstim_behavior_qc_5 {
-	tag 'capsule-2806581'
-	container "$REGISTRY_HOST/published/b8993607-57ed-4cbe-8b18-a0523228410f:v3"
+	tag 'capsule-9367761'
+	container "$REGISTRY_HOST/capsule/a7306bbf-3ea1-4f7f-9b97-cd62658604e5"
 
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
 	path 'capsule/data/ophys' from ophys_mount_to_aind_ophys_camstim_behavior_qc_4.collect()
 
 	output:
 	path 'capsule/results/*'
+	path 'capsule/results/*.json' into capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_pipeline_processing_metadata_aggregator_7_9
 
 	script:
 	"""
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=b8993607-57ed-4cbe-8b18-a0523228410f
+	export CO_CAPSULE_ID=a7306bbf-3ea1-4f7f-9b97-cd62658604e5
 	export CO_CPUS=1
 	export CO_MEMORY=8053063680
 
@@ -140,9 +145,9 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v3.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-9367761.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v3.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-9367761.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
@@ -164,7 +169,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
 	path 'capsule/data/nwb/' from capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5.collect()
@@ -172,6 +177,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 
 	output:
 	path 'capsule/results/*'
+	path 'capsule/results/*.json' into capsule_aind_licks_rewards_nwb_6_to_capsule_aind_pipeline_processing_metadata_aggregator_7_7
 
 	script:
 	"""
@@ -213,11 +219,14 @@ process capsule_aind_pipeline_processing_metadata_aggregator_7 {
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
-	path 'capsule/data/' from ophys_mount_to_aind_pipeline_processing_metadata_aggregator_7.collect()
-	path 'capsule/data/' from capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8.collect()
+	path 'capsule/data/' from capsule_aind_licks_rewards_nwb_6_to_capsule_aind_pipeline_processing_metadata_aggregator_7_7.collect()
+	path 'capsule/data/' from capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_pipeline_processing_metadata_aggregator_7_8.collect()
+	path 'capsule/data/' from capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_pipeline_processing_metadata_aggregator_7_9.collect()
+	path 'capsule/data/' from ophys_mount_to_aind_pipeline_processing_metadata_aggregator_10.collect()
+	path 'capsule/data/' from capsule_aind_running_speed_nwb_3_to_capsule_aind_pipeline_processing_metadata_aggregator_7_11.collect()
 
 	output:
 	path 'capsule/results/*'
