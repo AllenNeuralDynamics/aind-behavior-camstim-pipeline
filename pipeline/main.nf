@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:f8439003a7819b7232bd2031891379ad8242183f9d68ac9e2ad976fedcf7f5a3
+// hash:sha256:f87eb31932c1f14d50b46cd3351cd5ce47ec38f43587cf278ecb8b4f0b093c35
 
 nextflow.enable.dsl = 1
 
@@ -66,8 +66,8 @@ process capsule_aind_running_speed_nwb_3 {
 
 // capsule - aind-stimulus-camstim-nwb
 process capsule_aind_stimulus_camstim_nwb_4 {
-	tag 'capsule-6731893'
-	container "$REGISTRY_HOST/published/b6908082-5b36-4e64-91d2-1b960d93a31d:v7"
+	tag 'capsule-4510069'
+	container "$REGISTRY_HOST/capsule/6b0aa5c9-bc08-46c6-8d16-712d706eb966:167f27ae41e8af97075591ac85a9e145"
 
 	cpus 4
 	memory '30 GB'
@@ -85,7 +85,7 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=b6908082-5b36-4e64-91d2-1b960d93a31d
+	export CO_CAPSULE_ID=6b0aa5c9-bc08-46c6-8d16-712d706eb966
 	export CO_CPUS=4
 	export CO_MEMORY=32212254720
 
@@ -96,10 +96,11 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v7.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6731893.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v7.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6731893.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	fi
+	git -C capsule-repo -c advice.detachedHead=false checkout 5e66192d80d6c612731ef65b9c04506fcea6fdf3 --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
@@ -164,8 +165,8 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 
 // capsule - aind-licks-rewards-nwb
 process capsule_aind_licks_rewards_nwb_6 {
-	tag 'capsule-3770822'
-	container "$REGISTRY_HOST/published/a1a6795a-6f4c-4311-87f8-53e93bc90fb5:v5"
+	tag 'capsule-6401169'
+	container "$REGISTRY_HOST/capsule/4d1d3b17-2d11-4636-b31c-97875566da99:7e1148d8433ce10520f7f0949e561588"
 
 	cpus 1
 	memory '7.5 GB'
@@ -185,7 +186,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=a1a6795a-6f4c-4311-87f8-53e93bc90fb5
+	export CO_CAPSULE_ID=4d1d3b17-2d11-4636-b31c-97875566da99
 	export CO_CPUS=1
 	export CO_MEMORY=8053063680
 
@@ -196,10 +197,11 @@ process capsule_aind_licks_rewards_nwb_6 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6401169.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6401169.git" capsule-repo
 	fi
+	git -C capsule-repo -c advice.detachedHead=false checkout aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
