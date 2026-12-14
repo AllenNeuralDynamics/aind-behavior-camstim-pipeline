@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:f87eb31932c1f14d50b46cd3351cd5ce47ec38f43587cf278ecb8b4f0b093c35
+// hash:sha256:068e58866946e34a042ac0aa9edf9b6a14dfffbde746f4cc3838bb86c8823c69
 
 nextflow.enable.dsl = 1
 
@@ -100,7 +100,7 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	fi
-	git -C capsule-repo -c advice.detachedHead=false checkout 5e66192d80d6c612731ef65b9c04506fcea6fdf3 --quiet
+	git -C capsule-repo checkout 5e66192d80d6c612731ef65b9c04506fcea6fdf3 --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
@@ -150,7 +150,7 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-9367761.git" capsule-repo
 	fi
-	git -C capsule-repo -c advice.detachedHead=false checkout a22e2e3aaf42d8245e593945c7f80786017280e6 --quiet
+	git -C capsule-repo checkout a22e2e3aaf42d8245e593945c7f80786017280e6 --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
@@ -201,7 +201,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6401169.git" capsule-repo
 	fi
-	git -C capsule-repo -c advice.detachedHead=false checkout aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd --quiet
+	git -C capsule-repo checkout aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
