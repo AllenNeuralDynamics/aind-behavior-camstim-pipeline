@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:068e58866946e34a042ac0aa9edf9b6a14dfffbde746f4cc3838bb86c8823c69
+// hash:sha256:0caab14f5714abb6b523caefdc04a7e5bf16efd4187890ca22cff38eab414d69
 
 nextflow.enable.dsl = 1
 
@@ -121,7 +121,7 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
 	path 'capsule/data/ophys' from ophys_mount_to_aind_ophys_camstim_behavior_qc_4.collect()
@@ -171,7 +171,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
 	path 'capsule/data/nwb/' from capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5.collect()
@@ -222,7 +222,7 @@ process capsule_aind_pipeline_processing_metadata_aggregator_7 {
 	cpus 1
 	memory '7.5 GB'
 
-	publishDir "$RESULTS_PATH", saveAs: { filename -> new File(filename).getName() }
+	publishDir "$RESULTS_PATH", mode: 'copy', saveAs: { filename -> new File(filename).getName() }
 
 	input:
 	path 'capsule/data/' from ophys_mount_to_aind_pipeline_processing_metadata_aggregator_7.collect()
