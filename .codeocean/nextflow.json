@@ -4,9 +4,10 @@
 		{
 			"name": "capsule_aind_running_speed_nwb_3",
 			"capsule": {
-				"id": "cae6cc32-44f9-49c4-aa70-b0236700e8ee",
+				"id": "06b256c7-4869-40ab-82c1-3c74bff19009",
 				"name": "aind-running-speed-nwb",
-				"slug": "5981111",
+				"slug": "7501486",
+				"version": 12,
 				"app_panel": true
 			},
 			"resources": {
@@ -28,9 +29,10 @@
 		{
 			"name": "capsule_aind_stimulus_camstim_nwb_4",
 			"capsule": {
-				"id": "6b0aa5c9-bc08-46c6-8d16-712d706eb966",
+				"id": "b6908082-5b36-4e64-91d2-1b960d93a31d",
 				"name": "aind-stimulus-camstim-nwb",
-				"slug": "4510069",
+				"slug": "6731893",
+				"version": 3,
 				"app_panel": true
 			},
 			"resources": {
@@ -60,9 +62,10 @@
 		{
 			"name": "capsule_aind_ophys_camstim_behavior_qc_5",
 			"capsule": {
-				"id": "a7306bbf-3ea1-4f7f-9b97-cd62658604e5",
+				"id": "b8993607-57ed-4cbe-8b18-a0523228410f",
 				"name": "aind-ophys-camstim-behavior-qc",
-				"slug": "9367761"
+				"slug": "2806581",
+				"version": 3
 			},
 			"resources": {
 				"cpus": 1,
@@ -86,9 +89,10 @@
 		{
 			"name": "capsule_aind_licks_rewards_nwb_6",
 			"capsule": {
-				"id": "4d1d3b17-2d11-4636-b31c-97875566da99",
+				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5",
 				"name": "aind-licks-rewards-nwb",
-				"slug": "6401169",
+				"slug": "3770822",
+				"version": 2,
 				"app_panel": true
 			},
 			"resources": {
@@ -119,12 +123,12 @@
 			}
 		},
 		{
-			"name": "capsule_aind_metadata_manager_capsule_7",
+			"name": "capsule_aind_pipeline_processing_metadata_aggregator_7",
 			"capsule": {
-				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653",
-				"name": "aind-metadata-manager-capsule",
-				"slug": "8324994",
-				"version": 9,
+				"id": "d51df783-d892-4304-a129-238a9baea72a",
+				"name": "aind-pipeline-processing-metadata-aggregator",
+				"slug": "8250608",
+				"version": 6,
 				"app_panel": true
 			},
 			"resources": {
@@ -133,11 +137,11 @@
 			},
 			"inputs": [
 				{
-					"id": "WxAXBPOgCcNA3DYq",
-					"source_id": "capsule_aind_ophys_camstim_behavior_qc_5",
-					"type": "capsule",
-					"name": "aind-ophys-camstim-behavior-qc",
-					"source_path": "*.json",
+					"id": "ZRhXU7RKwbAKUBzp",
+					"source_id": "0603b645-d3f9-4ba6-b3cf-13998ecf52ce",
+					"type": "dataset",
+					"name": "ophys_mount",
+					"source_path": "ophys_mount/*.json",
 					"collect": true
 				},
 				{
@@ -147,34 +151,10 @@
 					"name": "aind-running-speed-nwb",
 					"source_path": "*.json",
 					"collect": true
-				},
-				{
-					"id": "wovr5FLLbKRsnYe5",
-					"source_id": "capsule_aind_stimulus_camstim_nwb_4",
-					"type": "capsule",
-					"name": "aind-stimulus-camstim-nwb",
-					"source_path": "*.json",
-					"collect": true
-				},
-				{
-					"id": "grpxB1errfM7aGmx",
-					"source_id": "capsule_aind_licks_rewards_nwb_6",
-					"type": "capsule",
-					"name": "aind-licks-rewards-nwb",
-					"source_path": "*.json",
-					"collect": true
-				},
-				{
-					"id": "ZRhXU7RKwbAKUBzp",
-					"source_id": "0603b645-d3f9-4ba6-b3cf-13998ecf52ce",
-					"type": "dataset",
-					"name": "ophys_mount",
-					"source_path": "ophys_mount/*.json",
-					"collect": true
 				}
 			],
 			"results": {
-				"id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
+				"id": "d51df783-d892-4304-a129-238a9baea72a"
 			}
 		}
 	]
