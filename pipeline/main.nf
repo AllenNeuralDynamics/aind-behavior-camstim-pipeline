@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:772d7b68d6d216512e40352e7e0f48f07943c82bbc61d58b000f3ba88835903d
+// hash:sha256:43d1ae587362634ee1b681751df12d99dee6ada7ff9fb937b3c1d04c7dfb4fdd
 
 nextflow.enable.dsl = 1
 
@@ -19,8 +19,8 @@ ophys_mount_to_aind_metadata_manager_capsule_11 = channel.fromPath(params.ophys_
 
 // capsule - aind-running-speed-nwb
 process capsule_aind_running_speed_nwb_3 {
-	tag 'capsule-7501486'
-	container "$REGISTRY_HOST/published/06b256c7-4869-40ab-82c1-3c74bff19009:v17"
+	tag 'capsule-5981111'
+	container "$REGISTRY_HOST/capsule/cae6cc32-44f9-49c4-aa70-b0236700e8ee"
 
 	cpus 4
 	memory '30 GB'
@@ -37,7 +37,7 @@ process capsule_aind_running_speed_nwb_3 {
 	#!/usr/bin/env bash
 	set -e
 
-	export CO_CAPSULE_ID=06b256c7-4869-40ab-82c1-3c74bff19009
+	export CO_CAPSULE_ID=cae6cc32-44f9-49c4-aa70-b0236700e8ee
 	export CO_CPUS=4
 	export CO_MEMORY=32212254720
 
@@ -48,9 +48,9 @@ process capsule_aind_running_speed_nwb_3 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v17.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-7501486.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-5981111.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v17.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-7501486.git" capsule-repo
+		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-5981111.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
@@ -67,7 +67,7 @@ process capsule_aind_running_speed_nwb_3 {
 // capsule - aind-stimulus-camstim-nwb
 process capsule_aind_stimulus_camstim_nwb_4 {
 	tag 'capsule-4510069'
-	container "$REGISTRY_HOST/capsule/6b0aa5c9-bc08-46c6-8d16-712d706eb966:167f27ae41e8af97075591ac85a9e145"
+	container "$REGISTRY_HOST/capsule/6b0aa5c9-bc08-46c6-8d16-712d706eb966"
 
 	cpus 4
 	memory '30 GB'
@@ -100,7 +100,6 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-4510069.git" capsule-repo
 	fi
-	git -C capsule-repo checkout 5e66192d80d6c612731ef65b9c04506fcea6fdf3 --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
@@ -116,7 +115,7 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 // capsule - aind-ophys-camstim-behavior-qc
 process capsule_aind_ophys_camstim_behavior_qc_5 {
 	tag 'capsule-9367761'
-	container "$REGISTRY_HOST/capsule/a7306bbf-3ea1-4f7f-9b97-cd62658604e5:6d9d2ddcbf92df0551e1d47233b30aa5"
+	container "$REGISTRY_HOST/capsule/a7306bbf-3ea1-4f7f-9b97-cd62658604e5"
 
 	cpus 1
 	memory '7.5 GB'
@@ -150,7 +149,6 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-9367761.git" capsule-repo
 	fi
-	git -C capsule-repo checkout a22e2e3aaf42d8245e593945c7f80786017280e6 --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
@@ -166,7 +164,7 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 // capsule - aind-licks-rewards-nwb
 process capsule_aind_licks_rewards_nwb_6 {
 	tag 'capsule-6401169'
-	container "$REGISTRY_HOST/capsule/4d1d3b17-2d11-4636-b31c-97875566da99:7e1148d8433ce10520f7f0949e561588"
+	container "$REGISTRY_HOST/capsule/4d1d3b17-2d11-4636-b31c-97875566da99"
 
 	cpus 1
 	memory '7.5 GB'
@@ -201,7 +199,6 @@ process capsule_aind_licks_rewards_nwb_6 {
 	else
 		git -c credential.helper= clone "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-6401169.git" capsule-repo
 	fi
-	git -C capsule-repo checkout aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd --quiet
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
 
