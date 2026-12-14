@@ -7,6 +7,8 @@
 				"id": "cae6cc32-44f9-49c4-aa70-b0236700e8ee",
 				"name": "aind-running-speed-nwb",
 				"slug": "5981111",
+				"commit": "7a1338e591777a58809fb1fa059cea0b55b7f8e7",
+				"image_tag": "9046f7c282d423afe96964b7a3d76e06",
 				"app_panel": true
 			},
 			"resources": {
@@ -31,6 +33,8 @@
 				"id": "6b0aa5c9-bc08-46c6-8d16-712d706eb966",
 				"name": "aind-stimulus-camstim-nwb",
 				"slug": "4510069",
+				"commit": "5e66192d80d6c612731ef65b9c04506fcea6fdf3",
+				"image_tag": "23653e1f9f2b9aea4fabb990bc1eea25",
 				"app_panel": true
 			},
 			"resources": {
@@ -62,7 +66,9 @@
 			"capsule": {
 				"id": "a7306bbf-3ea1-4f7f-9b97-cd62658604e5",
 				"name": "aind-ophys-camstim-behavior-qc",
-				"slug": "9367761"
+				"slug": "9367761",
+				"commit": "a22e2e3aaf42d8245e593945c7f80786017280e6",
+				"image_tag": "6d9d2ddcbf92df0551e1d47233b30aa5"
 			},
 			"resources": {
 				"cpus": 1,
@@ -89,6 +95,8 @@
 				"id": "4d1d3b17-2d11-4636-b31c-97875566da99",
 				"name": "aind-licks-rewards-nwb",
 				"slug": "6401169",
+				"commit": "aab5c74a88ba2b63d1abaafa93685f64e1e0c5cd",
+				"image_tag": "7e1148d8433ce10520f7f0949e561588",
 				"app_panel": true
 			},
 			"resources": {
