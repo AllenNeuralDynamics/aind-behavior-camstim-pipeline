@@ -1,3 +1,17 @@
+# [1.0.0](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v0.3.1...v1.0.0) (2026-12-15)
+
+
+### Features
+
+* upgrade to aind-data-schema v2 ([#19](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/issues/19)) ([9da59d2](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/9da59d2b0532bc750c3d62d86eabb4b93b128efa))
+
+
+### BREAKING CHANGES
+
+* assets with aind-data-schema v1 metadata are no longer supported.
+
+
+
 ## [0.3.1](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v0.3.0...v0.3.1) (2026-08-27)
 
 
@@ -31,15 +45,6 @@
 ### Bug Fixes
 
 * update aind-running-speed-nwb to trim up to 3 stimulus frames to match wheel events. ([268c125](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/268c1257d2e45b503184e797e169b48d4fa84cbc))
-
-
-
-## [0.2.1](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v0.2.0...v0.2.1) (2026-03-27)
-
-
-### Bug Fixes
-
-* edit layout and upgrade running capsule to v10 ([40e76d6](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/40e76d6cebdf4b551cdf25426faccc3d25bd731e))
 
 
 
