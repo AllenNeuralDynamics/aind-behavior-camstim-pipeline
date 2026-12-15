@@ -41,19 +41,34 @@
 			"target": "capsule_aind_licks_rewards_nwb_6"
 		},
 		{
-			"id": "xy-edge__capsule_aind_pipeline_processing_metadata_aggregator_7-results",
-			"source": "capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__capsule_aind_metadata_manager_capsule_7-results",
+			"source": "capsule_aind_metadata_manager_capsule_7",
 			"target": "results"
 		},
 		{
-			"id": "xy-edge__capsule_aind_running_speed_nwb_3-capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__capsule_aind_running_speed_nwb_3-capsule_aind_metadata_manager_capsule_7",
 			"source": "capsule_aind_running_speed_nwb_3",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		},
 		{
-			"id": "xy-edge__0603b645-d3f9-4ba6-b3cf-13998ecf52ce-capsule_aind_pipeline_processing_metadata_aggregator_7",
+			"id": "xy-edge__0603b645-d3f9-4ba6-b3cf-13998ecf52ce-capsule_aind_metadata_manager_capsule_7",
 			"source": "0603b645-d3f9-4ba6-b3cf-13998ecf52ce",
-			"target": "capsule_aind_pipeline_processing_metadata_aggregator_7"
+			"target": "capsule_aind_metadata_manager_capsule_7"
+		},
+		{
+			"id": "xy-edge__capsule_aind_ophys_camstim_behavior_qc_5-capsule_aind_metadata_manager_capsule_7",
+			"source": "capsule_aind_ophys_camstim_behavior_qc_5",
+			"target": "capsule_aind_metadata_manager_capsule_7"
+		},
+		{
+			"id": "xy-edge__capsule_aind_stimulus_camstim_nwb_4-capsule_aind_metadata_manager_capsule_7",
+			"source": "capsule_aind_stimulus_camstim_nwb_4",
+			"target": "capsule_aind_metadata_manager_capsule_7"
+		},
+		{
+			"id": "xy-edge__capsule_aind_licks_rewards_nwb_6-capsule_aind_metadata_manager_capsule_7",
+			"source": "capsule_aind_licks_rewards_nwb_6",
+			"target": "capsule_aind_metadata_manager_capsule_7"
 		}
 	],
 	"nodes": [
@@ -74,18 +89,6 @@
 			"position": {
 				"x": -114.02972865387414,
 				"y": 552.3884506975311
-			},
-			"selected": true,
-			"type": "capsule"
-		},
-		{
-			"data": {
-				"capsule_id": "d51df783-d892-4304-a129-238a9baea72a"
-			},
-			"id": "capsule_aind_pipeline_processing_metadata_aggregator_7",
-			"position": {
-				"x": -240.00000000000006,
-				"y": 870
 			},
 			"selected": false,
 			"type": "capsule"
@@ -123,7 +126,7 @@
 				"x": 538.2721303652783,
 				"y": 163.6676313420724
 			},
-			"selected": true,
+			"selected": false,
 			"type": "capsule"
 		},
 		{
@@ -133,12 +136,24 @@
 				"y": -120
 			},
 			"type": "dataset"
+		},
+		{
+			"data": {
+				"capsule_id": "22261566-0b4f-42aa-bcaa-58efa55bf653"
+			},
+			"id": "capsule_aind_metadata_manager_capsule_7",
+			"position": {
+				"x": 1003.8191681735984,
+				"y": 923.866184448463
+			},
+			"selected": false,
+			"type": "capsule"
 		}
 	],
-	"timestamp": 1787872005919,
+	"timestamp": 1797372874578,
 	"viewport": {
-		"x": 321.5005583116696,
-		"y": 104.01033973412115,
-		"zoom": 0.40841949778434267
+		"x": 357.31985660708096,
+		"y": 111.6440177252585,
+		"zoom": 0.43870014771048743
 	}
 }
