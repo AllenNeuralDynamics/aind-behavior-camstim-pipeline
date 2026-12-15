@@ -83,7 +83,7 @@
 		},
 		{
 			"data": {
-				"capsule_id": "6b0aa5c9-bc08-46c6-8d16-712d706eb966"
+				"capsule_id": "b6908082-5b36-4e64-91d2-1b960d93a31d"
 			},
 			"id": "capsule_aind_stimulus_camstim_nwb_4",
 			"position": {
@@ -95,7 +95,7 @@
 		},
 		{
 			"data": {
-				"capsule_id": "cae6cc32-44f9-49c4-aa70-b0236700e8ee"
+				"capsule_id": "06b256c7-4869-40ab-82c1-3c74bff19009"
 			},
 			"id": "capsule_aind_running_speed_nwb_3",
 			"position": {
@@ -107,7 +107,7 @@
 		},
 		{
 			"data": {
-				"capsule_id": "4d1d3b17-2d11-4636-b31c-97875566da99"
+				"capsule_id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5"
 			},
 			"id": "capsule_aind_licks_rewards_nwb_6",
 			"position": {
@@ -119,7 +119,7 @@
 		},
 		{
 			"data": {
-				"capsule_id": "a7306bbf-3ea1-4f7f-9b97-cd62658604e5"
+				"capsule_id": "b8993607-57ed-4cbe-8b18-a0523228410f"
 			},
 			"id": "capsule_aind_ophys_camstim_behavior_qc_5",
 			"position": {
@@ -146,9 +146,14 @@
 				"x": 1003.8191681735984,
 				"y": 923.866184448463
 			},
-			"selected": true,
+			"selected": false,
 			"type": "capsule"
 		}
 	],
-	"timestamp": 1797291547842
+	"timestamp": 1797372874578,
+	"viewport": {
+		"x": 357.31985660708096,
+		"y": 111.6440177252585,
+		"zoom": 0.43870014771048743
+	}
 }
