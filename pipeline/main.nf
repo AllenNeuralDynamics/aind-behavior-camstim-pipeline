@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:70272d04b0de0ffd79ce5b442a1e8bc7ea5911f67075461cae80e86f75b7ed44
+// hash:sha256:2007d45d6a32efda107138b2ddbc02928efcc08f5a6686ab6e029d310bf68ed4
 
 nextflow.enable.dsl = 1
 
@@ -115,7 +115,7 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 // capsule - aind-ophys-camstim-behavior-qc
 process capsule_aind_ophys_camstim_behavior_qc_5 {
 	tag 'capsule-2806581'
-	container "$REGISTRY_HOST/published/b8993607-57ed-4cbe-8b18-a0523228410f:v4"
+	container "$REGISTRY_HOST/published/b8993607-57ed-4cbe-8b18-a0523228410f:v5"
 
 	cpus 1
 	memory '7.5 GB'
@@ -145,9 +145,9 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v4.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v4.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
+		git -c credential.helper= clone --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-2806581.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
@@ -164,7 +164,7 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 // capsule - aind-licks-rewards-nwb
 process capsule_aind_licks_rewards_nwb_6 {
 	tag 'capsule-3770822'
-	container "$REGISTRY_HOST/published/a1a6795a-6f4c-4311-87f8-53e93bc90fb5:v5"
+	container "$REGISTRY_HOST/published/a1a6795a-6f4c-4311-87f8-53e93bc90fb5:v6"
 
 	cpus 1
 	memory '7.5 GB'
@@ -195,9 +195,9 @@ process capsule_aind_licks_rewards_nwb_6 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 --branch v6.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v5.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
+		git -c credential.helper= clone --branch v6.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-3770822.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo

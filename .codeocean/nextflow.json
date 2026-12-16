@@ -65,7 +65,7 @@
 				"id": "b8993607-57ed-4cbe-8b18-a0523228410f",
 				"name": "aind-ophys-camstim-behavior-qc",
 				"slug": "2806581",
-				"version": 4
+				"version": 5
 			},
 			"resources": {
 				"cpus": 1,
@@ -92,7 +92,7 @@
 				"id": "a1a6795a-6f4c-4311-87f8-53e93bc90fb5",
 				"name": "aind-licks-rewards-nwb",
 				"slug": "3770822",
-				"version": 5,
+				"version": 6,
 				"app_panel": true
 			},
 			"resources": {
