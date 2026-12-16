@@ -60,6 +60,19 @@ Tools used to read files in python are [h5py](https://pypi.org/project/h5py/), j
  ```
 
 
+# Parameters
+
+The derived data description is written by [aind-metadata-manager-capsule](https://github.com/AllenNeuralDynamics/aind-metadata-manager-capsule), which takes its parameters from the pipeline's app panel. `process_name` is appended to the raw asset name to form the derived asset name, so it must be set to keep this pipeline's output distinct from the output of the other pipelines that process the same raw asset. Omitting it falls back to the metadata manager default, `processed`, which several pipelines then share.
+
+```json
+[
+    {
+        "param_name": "process_name",
+        "value": "behavior-processed"
+    }
+]
+```
+
 # Run
 
 `aind` Runs in the Code Ocean pipeline [here](https://codeocean.allenneuraldynamics.org/capsule/7026342/tree). If a user has credentials for `aind` Code Ocean, the pipeline can be run using the [Code Ocean API](https://github.com/codeocean/codeocean-sdk-python). 
