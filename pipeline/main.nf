@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:2007d45d6a32efda107138b2ddbc02928efcc08f5a6686ab6e029d310bf68ed4
+// hash:sha256:f88f0a330d9517010aecde12f5aaddac64b231ac19c84890f25bbd6d9e8a5f44
 
 nextflow.enable.dsl = 1
 
@@ -12,8 +12,8 @@ ophys_mount_to_aind_ophys_camstim_behavior_qc_4 = channel.fromPath(params.ophys_
 capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5 = channel.create()
 ophys_mount_to_aind_licks_rewards_nwb_6 = channel.fromPath(params.ophys_mount_url + "/", type: 'any')
 capsule_aind_licks_rewards_nwb_6_to_capsule_aind_metadata_manager_capsule_7_7 = channel.create()
-capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_8 = channel.create()
-capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_9 = channel.create()
+capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_8 = channel.create()
+capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_9 = channel.create()
 ophys_mount_to_aind_metadata_manager_capsule_10 = channel.fromPath(params.ophys_mount_url + "/*.json", type: 'any')
 capsule_aind_running_speed_nwb_3_to_capsule_aind_metadata_manager_capsule_7_11 = channel.create()
 
@@ -78,7 +78,7 @@ process capsule_aind_stimulus_camstim_nwb_4 {
 
 	output:
 	path 'capsule/results/*' into capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_licks_rewards_nwb_6_5
-	path 'capsule/results/*.json' into capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_8
+	path 'capsule/results/*.json' into capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_9
 
 	script:
 	"""
@@ -127,7 +127,7 @@ process capsule_aind_ophys_camstim_behavior_qc_5 {
 
 	output:
 	path 'capsule/results/*'
-	path 'capsule/results/*.json' into capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_9
+	path 'capsule/results/camstim-behavior-qc/*.json' into capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_8
 
 	script:
 	"""
@@ -177,7 +177,7 @@ process capsule_aind_licks_rewards_nwb_6 {
 
 	output:
 	path 'capsule/results/*'
-	path 'capsule/results/*.json' into capsule_aind_licks_rewards_nwb_6_to_capsule_aind_metadata_manager_capsule_7_7
+	path 'capsule/results/licks-rewards-nwb/*.json' into capsule_aind_licks_rewards_nwb_6_to_capsule_aind_metadata_manager_capsule_7_7
 
 	script:
 	"""
@@ -223,8 +223,8 @@ process capsule_aind_metadata_manager_capsule_7 {
 
 	input:
 	path 'capsule/data/' from capsule_aind_licks_rewards_nwb_6_to_capsule_aind_metadata_manager_capsule_7_7.collect()
-	path 'capsule/data/' from capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_8.collect()
-	path 'capsule/data/' from capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_9.collect()
+	path 'capsule/data/' from capsule_aind_ophys_camstim_behavior_qc_5_to_capsule_aind_metadata_manager_capsule_7_8.collect()
+	path 'capsule/data/' from capsule_aind_stimulus_camstim_nwb_4_to_capsule_aind_metadata_manager_capsule_7_9.collect()
 	path 'capsule/data/' from ophys_mount_to_aind_metadata_manager_capsule_10.collect()
 	path 'capsule/data/' from capsule_aind_running_speed_nwb_3_to_capsule_aind_metadata_manager_capsule_7_11.collect()
 

@@ -141,15 +141,7 @@
 					"source_id": "capsule_aind_licks_rewards_nwb_6",
 					"type": "capsule",
 					"name": "aind-licks-rewards-nwb",
-					"source_path": "*.json",
-					"collect": true
-				},
-				{
-					"id": "s1cFXKmNbKgcnyzp",
-					"source_id": "capsule_aind_stimulus_camstim_nwb_4",
-					"type": "capsule",
-					"name": "aind-stimulus-camstim-nwb",
-					"source_path": "*.json",
+					"source_path": "licks-rewards-nwb/*.json",
 					"collect": true
 				},
 				{
@@ -157,6 +149,14 @@
 					"source_id": "capsule_aind_ophys_camstim_behavior_qc_5",
 					"type": "capsule",
 					"name": "aind-ophys-camstim-behavior-qc",
+					"source_path": "camstim-behavior-qc/*.json",
+					"collect": true
+				},
+				{
+					"id": "s1cFXKmNbKgcnyzp",
+					"source_id": "capsule_aind_stimulus_camstim_nwb_4",
+					"type": "capsule",
+					"name": "aind-stimulus-camstim-nwb",
 					"source_path": "*.json",
 					"collect": true
 				},
