@@ -1,3 +1,12 @@
+## [1.0.1](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v1.0.0...v1.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* keep step records out of the asset root ([#21](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/issues/21)) ([75d8abd](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/75d8abd64ba2d0067df19b9e080ffcc01322b683))
+
+
+
 # [1.0.0](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v0.3.1...v1.0.0) (2026-12-15)
 
 
@@ -36,15 +45,6 @@
 ### Bug Fixes
 
 * correct logic for trimming up to 3 stimulus frames ([95e912d](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/95e912d2839050302358ef24301eb9503c362b4d))
-
-
-
-## [0.2.2](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/compare/v0.2.1...v0.2.2) (2026-04-01)
-
-
-### Bug Fixes
-
-* update aind-running-speed-nwb to trim up to 3 stimulus frames to match wheel events. ([268c125](https://github.com/AllenNeuralDynamics/aind-behavior-camstim-pipeline/commit/268c1257d2e45b503184e797e169b48d4fa84cbc))
 
 
 
